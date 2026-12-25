@@ -104,3 +104,6 @@ article .opener::first-letter{float:left;font-size:3.05em;line-height:.83;paddin
 /* wiki-chain reading links (2026-07-20) */
 .related{font-size:1.18em;font-weight:700;margin-top:34px;padding-top:18px;border-top:1px solid rgba(44,74,59,.25)}
 .related a{text-decoration:underline}
+
+/* long links wrap on phones */
+article a{overflow-wrap:anywhere}
