@@ -6,7 +6,15 @@
   <atom:link href="https://theretreatregister.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Verification progress from The Retreat Register, published with real numbers: coverage snapshots, data findings, and what gets cut from the register and why.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 05:01:14 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 05:01:46 +0000</lastBuildDate>
+
+  <item>
+    <title>Company Offsite Dress Code: What to Put in the Invite</title>
+    <link>https://theretreatregister.com/updates/offsite-dress-code/</link>
+    <guid isPermaLink="true">https://theretreatregister.com/updates/offsite-dress-code/</guid>
+    <pubDate>Sun, 27 Dec 2026 05:01:46 +0000</pubDate>
+    <description>Write the offsite dress code into the invite, one line for each part of the day, with notes on weather and walking.</description>
+  </item>
 
   <item>
     <title>Retreat Emergency Plan: What to Write Down Before Guests Arrive</title>
