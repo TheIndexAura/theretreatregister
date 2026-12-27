@@ -6,7 +6,15 @@
   <atom:link href="https://theretreatregister.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Verification progress from The Retreat Register, published with real numbers: coverage snapshots, data findings, and what gets cut from the register and why.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 20:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 15:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Short-Term Rental for a Corporate Retreat: What Owners Put in Writing</title>
+    <link>https://theretreatregister.com/updates/str-owners-corporate-groups/</link>
+    <guid isPermaLink="true">https://theretreatregister.com/updates/str-owners-corporate-groups/</guid>
+    <pubDate>Wed, 30 Dec 2026 15:00:00 +0000</pubDate>
+    <description>What corporate planners ask a short-term rental before booking: where the team works, who invoices, and the house rules.</description>
+  </item>
 
   <item>
     <title>Retreat Planning Committee: Name Roles Before the Venue Search</title>
