@@ -6,7 +6,15 @@
   <atom:link href="https://theretreatregister.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Verification progress from The Retreat Register, published with real numbers: coverage snapshots, data findings, and what gets cut from the register and why.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 20:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Retreat Planning Committee: Name Roles Before the Venue Search</title>
+    <link>https://theretreatregister.com/updates/retreat-planning-committee/</link>
+    <guid isPermaLink="true">https://theretreatregister.com/updates/retreat-planning-committee/</guid>
+    <pubDate>Tue, 29 Dec 2026 20:00:00 +0000</pubDate>
+    <description>Split the work of a retreat committee before the venue search: one coordinator, then owners for venue, program, food and sign-ups.</description>
+  </item>
 
   <item>
     <title>Choosing an Offsite City: Check Flights and Season Before Venues</title>
