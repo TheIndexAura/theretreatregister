@@ -6,7 +6,15 @@
   <atom:link href="https://theretreatregister.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Verification progress from The Retreat Register, published with real numbers: coverage snapshots, data findings, and what gets cut from the register and why.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 20:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 15:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Choosing an Offsite City: Check Flights and Season Before Venues</title>
+    <link>https://theretreatregister.com/updates/offsite-city-choice/</link>
+    <guid isPermaLink="true">https://theretreatregister.com/updates/offsite-city-choice/</guid>
+    <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Choose an offsite city in order: where the team flies from, the season, then the venues that can hold the group.</description>
+  </item>
 
   <item>
     <title>First Company Offsite: Start With the Budget Ask and Approvals</title>
