@@ -162,6 +162,7 @@ main{flex:1 0 auto}
   }
 }
 </style>
+<link rel="stylesheet" href="/assets/ask-opener.css">
 </head>
 <body>
 <div class="site-shell">
@@ -174,16 +175,22 @@ main{flex:1 0 auto}
     </a>
     <nav aria-label="Main">
       <ul>
+    <li><a href="/venues/">Venues</a></li>
     <li><a href="/updates/">Updates</a></li>
     <li><a href="/markets/">Markets</a></li>
     <li><a href="/methodology/">Methodology</a></li>
-    <li><a href="/whats-coming/">What&rsquo;s Coming</a></li>
+    <li><a href="/whats-coming/">What It Does</a></li>
     <li><a href="/about/">About</a></li>
       </ul>
     </nav>
   </div>
   <hr class="masthead-rule">
 </header>
+<div class="ask-strip" data-ask-opener>
+  <form class="wrap" action="/venues/" method="get" role="search" data-ask-strip>
+    <label><b>Ask the Register</b><input type="search" name="ask" enterkeyhint="search" autocomplete="off" placeholder="Describe the venue you need, e.g. warm state, 40 people, lodging&hellip;"></label>
+  </form>
+</div>
 
 <main class="wrap nf">
   <div class="nf-grid">

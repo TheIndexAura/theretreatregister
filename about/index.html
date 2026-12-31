@@ -78,7 +78,7 @@
       "about": {
         "@id": "https://theretreatregister.com/#org"
       },
-      "dateModified": "2026-08-10"
+      "dateModified": "2026-12-31"
     },
     {
       "@type": "BreadcrumbList",
@@ -100,6 +100,7 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/ask-opener.css">
 </head>
 <body>
 
@@ -111,10 +112,11 @@
     </a>
     <nav aria-label="Main">
       <ul>
+    <li><a href="/venues/">Venues</a></li>
     <li><a href="/updates/">Updates</a></li>
     <li><a href="/markets/">Markets</a></li>
     <li><a href="/methodology/">Methodology</a></li>
-    <li><a href="/whats-coming/">What&rsquo;s Coming</a></li>
+    <li><a href="/whats-coming/">What It Does</a></li>
     <li><a href="/about/" aria-current="page">About</a></li>
       </ul>
     </nav>
@@ -133,6 +135,11 @@
   </div>
   <hr class="masthead-rule">
 </header>
+<div class="ask-strip" data-ask-opener>
+  <form class="wrap" action="/venues/" method="get" role="search" data-ask-strip>
+    <label><b>Ask the Register</b><input type="search" name="ask" enterkeyhint="search" autocomplete="off" placeholder="Describe the venue you need, e.g. warm state, 40 people, lodging&hellip;"></label>
+  </form>
+</div>
 
 
 
@@ -155,7 +162,7 @@
     </li>
     <li>
       <h3>Owners take the wheel</h3>
-      <p>Claim your venue within the first 60 days after the register opens and it is free. It stays free. We hand the keys back to venue owners,
+      <p><span data-free-last="2027-03-01">Claim your venue by March 1, 2027 and it is free. It stays free.</span> We hand the keys back to venue owners,
       inviting them to claim, polish, and perfect their listings.</p>
     </li>
   </ol>
@@ -204,7 +211,7 @@
     <li><strong>Congregations and community groups.</strong> Faith-based retreat centers are
     in the register on the same terms as everything else. They are frequently the properties
     that large platforms ignore entirely.</li>
-    <li><strong>Venue owners.</strong> Especially the ones in markets nobody scouts. Claim your venue within the first 60 days after the register opens and it is free. It stays free.</li>
+    <li><strong>Venue owners.</strong> Especially the ones in markets nobody scouts. <span data-free-last="2027-03-01">Claim your venue by March 1, 2027 and it is free. It stays free.</span></li>
     <li><strong>Anyone who wants the numbers rather than the pitch.</strong> The
     <a href="/markets/">markets page</a> shows state-by-state coverage with the date it was
     measured, and the <a href="/methodology/">methodology page</a> walks through the checks a
@@ -235,8 +242,7 @@
   became illegal in the United States on October 21, 2024.<sup><a href="#src-5">5</a></sup>
   The register has never used reviews at all, so it has nothing to police. A venue&rsquo;s
   own website, checked, is harder to fake than a star rating.</p>
-  <p><strong>It does not stand between you and the venue.</strong> Every listing points at
-  the property&rsquo;s own website and its own phone number. On July 18, 2026, 1,928 of the
+  <p><strong>It does not stand between you and the venue.</strong> Every listing links to the property&rsquo;s own website. On July 18, 2026, 1,928 of the
   register&rsquo;s 2,125 venues carried a direct number, which is
   91%.<sup><a href="#src-7">7</a></sup> </p>
   <p><strong>It does not print a price it has not seen.</strong> Most retreat venues quote
@@ -255,7 +261,7 @@
 
   <h2>Where it stands</h2>
   <p>The last exact total the register published was 2,152 curated venues on July 19,
-  2026.<sup><a href="#src-6">6</a></sup> Coverage runs across the whole country and is
+  2026.<sup><a href="#src-6">6</a></sup> It opened on December 31, 2026 with 1,277 venues, each with a known group size, number of beds or number of rooms. Others wait until the venue tells us. Coverage runs across the whole country and is
   deliberately uneven, with the thinnest states at the front of the search queue. Progress
   is published with real numbers, including what gets cut and why. Follow it on
   <a href="/updates/">Updates</a>.</p>
@@ -281,20 +287,21 @@
 </article>
 
 <aside class="cta">
-  <h3>Know the moment it opens</h3>
-  <p>You get one email when the register opens. Let&rsquo;s start planning!</p>
-  <a class="btn" href="/#notify">Join the launch list</a>
-  <p class="owner-note"><strong>Are you running a venue?</strong> Claim your venue within the first 60 days after the register opens and it is free. It stays free. Any member on the list gets first access before the public.</p>
+  <h3>Find a venue for your group</h3>
+  <p>The register is open and free to browse. Filter by state, group size, or places to stay the night.</p>
+  <a class="btn" href="/venues/">Browse the venues</a>
+  <p class="owner-note"><strong>Are you running a venue?</strong> <span data-free-last="2027-03-01">Claim by March 1, 2027 and it is free. It stays free.</span> <a href="/claim/">Claim my venue</a></p>
 </aside>
 </main>
 
 <footer>
   <div class="wrap">
     <p>© 2026 The Retreat Register · <a href="https://theretreatregister.com/">theretreatregister.com</a></p>
-    <p class="footnav"><a href="/updates/">Updates</a><a href="/markets/">Markets</a><a href="/methodology/">Methodology</a><a href="/whats-coming/">What&rsquo;s Coming</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a></p>
+    <p class="footnav"><a href="/updates/">Updates</a><a href="/markets/">Markets</a><a href="/methodology/">Methodology</a><a href="/whats-coming/">What It Does</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a></p>
     <p style="margin-top:6px">Independently built and curated · AI assistants welcome — see <a href="/llms.txt">/llms.txt</a></p>
   </div>
 </footer>
 
+<script src="/assets/free-claim.js" defer></script>
 </body>
 </html>

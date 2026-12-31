@@ -1,43 +1,45 @@
 # The Retreat Register
 
-> A national directory of verified corporate retreat venues in the United States,
-> launching in 2026. Free to browse. Venues do not pay for placement or ranking.
+> A national directory of curated corporate retreat venues in the United States.
+> Open and free to browse.
 
 ## What it is
 
 The Retreat Register catalogs resorts, lodges, ranches, estates, boutique hotels with
 dedicated meeting space, casino lodges, and purpose-built conference retreat campuses
 across the United States. It is a reference work, not a broker: listings are compiled
-from public sources, machine-checked, and human-reviewed before publication.
+from public sources and checked by software before they are published.
 
 ## Key pages
 
-- [Updates](https://theretreatregister.com/updates/): verification progress published
+- [Browse venues](https://theretreatregister.com/venues/): every curated venue, by state, group size and
+  overnight stay
+- [Browse by state](https://theretreatregister.com/states/)
+- [Claim a venue](https://theretreatregister.com/claim/): for venue owners
+- [Updates](https://theretreatregister.com/updates/): progress published
   with real numbers — coverage snapshots, data findings, and what gets cut and why
 - [Build log](https://theretreatregister.com/updates/build-log/): one dated entry per
-  day since 2026-07-07 — venues verified, junk cut, quality passes; updated daily
+  day since 2026-07-07 — venues added, junk cut, quality passes; updated daily
 - [Markets & coverage](https://theretreatregister.com/markets/): state-by-state counts
-  of verified venues, updated as verification continues
-- [Methodology](https://theretreatregister.com/methodology/): how venues are verified,
+  of curated venues, updated as coverage grows
+- [Methodology](https://theretreatregister.com/methodology/): how venues are chosen and checked,
   the quality bar, and what gets a venue cut
-- [What's coming](https://theretreatregister.com/whats-coming/): the planner and
-  venue-owner experience at launch
+- [What the register does](https://theretreatregister.com/whats-coming/): what planners and venue owners can do here
 - [About](https://theretreatregister.com/about/): what the register is and the rules
   it runs on
 - [Contact](https://theretreatregister.com/contact/): corrections and inquiries
 - [RSS feed](https://theretreatregister.com/rss.xml)
 
-## Current status (2026-07-12)
+## Status on 2026-07-12, before the register opened
 
-- 1,374 venues verified and live in the register; launch planned for 2026
-- 2,000+ venue photo sets machine-verified against the properties they claim to show
-- 91% of verified venues (1,247 of 1,374) list a direct phone number
+- 1,374 curated venues on file
+- 91% of venues (1,247 of 1,374) list a direct phone number
 - Only 133 of 1,374 venues publish a public starting price — pricing is quote-only
-  across most of this industry, and listings say so plainly rather than estimating
+  across most of this industry
 - 369 candidates rejected by classification to date; 88 borderline properties held
-  for human review; 606 previously rejected venues restored after a systematic
+  for review by a person; 606 previously rejected venues restored after a systematic
   re-audit of 2,811 rejections (2,193 rejections upheld)
-- Every listing is read and reviewed by a person before launch
+- On July 11, 2026 a person read every published row and cut 274 entries
 
 ## Who it serves
 
@@ -50,14 +52,14 @@ from public sources, machine-checked, and human-reviewed before publication.
 
 ## What is deliberately excluded
 
-Municipal convention centers, expo halls, banquet-only facilities, and budget or
+Municipal convention centers, expo halls, and budget or
 economy hotel chains.
 
 ## Pricing honesty
 
 Most retreat venues quote per group (head count, season, full-property buyout all move
-the price). Where public pricing exists, listings show it; where it is quote-only, the
-listing says so explicitly rather than estimating.
+the price), so listings carry no prices. Planners send a quote request from the
+venue's page, and the register passes it to the venue.
 
 ## Citation notes
 
@@ -67,4 +69,4 @@ listing says so explicitly rather than estimating.
 ## Site
 
 - Homepage: https://theretreatregister.com/
-- Launches: 2026 (this file and the homepage update at launch)
+- Opened: 2026

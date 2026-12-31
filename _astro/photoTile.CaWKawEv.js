@@ -1,0 +1,1 @@
+function e(e){return`<div class="photo-tile"><span class="photo-tile-badge" aria-hidden="true">${e.replace(/^the\s+/i,``).split(/[^\p{L}\p{N}]+/u).filter(Boolean).slice(0,2).map(e=>e.charAt(0).toUpperCase()).join(``)}</span><span class="photo-tile-label">Photo awaiting the venue</span></div>`}export{e as t};

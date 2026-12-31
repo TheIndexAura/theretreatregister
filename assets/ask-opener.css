@@ -1,0 +1,14 @@
+/* Ask the Register openers (src/lib/askOpener.mjs), boards 1 and 3b.
+   Plain CSS on the live site.css tokens, so the carried-over live pages can load it too. */
+.ask-strip{background:color-mix(in srgb,var(--line) 40%,var(--paper));border-bottom:1px solid var(--line);padding:13px 0}
+.ask-strip label{display:flex;align-items:center;gap:12px;padding:11px 16px;border:1px solid var(--brass);border-radius:8px;
+  background:var(--paper);font:400 .95rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:text}
+.ask-strip label:focus-within{outline:2px solid var(--pine);outline-offset:2px}
+.ask-strip b{flex:none;font-weight:600;color:var(--pine)}
+.ask-strip input{flex:1;min-width:0;border:0;padding:0;background:none;font:inherit;color:var(--ink);outline:none;text-overflow:ellipsis}
+.ask-strip input::placeholder{color:var(--muted);opacity:1}
+
+.ask-fab{position:fixed;right:24px;bottom:24px;z-index:40;padding:14px 22px;border-radius:999px;background:var(--pine-deep);
+  color:#f3ecdd;font:600 .95rem system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;
+  box-shadow:0 8px 24px rgba(20,28,23,.25)}
+.ask-fab:focus-visible{outline:2px solid var(--brass);outline-offset:3px}

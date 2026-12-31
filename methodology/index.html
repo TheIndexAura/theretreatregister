@@ -78,7 +78,7 @@
       "about": {
         "@id": "https://theretreatregister.com/#org"
       },
-      "dateModified": "2026-08-10"
+      "dateModified": "2026-12-31"
     },
     {
       "@type": "BreadcrumbList",
@@ -100,6 +100,7 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/ask-opener.css">
 </head>
 <body>
 
@@ -111,10 +112,11 @@
     </a>
     <nav aria-label="Main">
       <ul>
+    <li><a href="/venues/">Venues</a></li>
     <li><a href="/updates/">Updates</a></li>
     <li><a href="/markets/">Markets</a></li>
     <li><a href="/methodology/" aria-current="page">Methodology</a></li>
-    <li><a href="/whats-coming/">What&rsquo;s Coming</a></li>
+    <li><a href="/whats-coming/">What It Does</a></li>
     <li><a href="/about/">About</a></li>
       </ul>
     </nav>
@@ -134,6 +136,11 @@
   </div>
   <hr class="masthead-rule">
 </header>
+<div class="ask-strip" data-ask-opener>
+  <form class="wrap" action="/venues/" method="get" role="search" data-ask-strip>
+    <label><b>Ask the Register</b><input type="search" name="ask" enterkeyhint="search" autocomplete="off" placeholder="Describe the venue you need, e.g. warm state, 40 people, lodging&hellip;"></label>
+  </form>
+</div>
 
 
 
@@ -156,7 +163,7 @@
     </li>
     <li>
       <h3>Owners take the wheel</h3>
-      <p>Claim your venue within the first 60 days after the register opens and it is free. It stays free. We hand the keys back to venue owners,
+      <p><span data-free-last="2027-03-01">Claim your venue by March 1, 2027 and it is free. It stays free.</span> We hand the keys back to venue owners,
       inviting them to claim, polish, and perfect their listings.</p>
     </li>
   </ol>
@@ -164,7 +171,7 @@
 
 <main class="wrap">
 <article>
-  <p class="meta">Last updated August 10, 2026 · Written by The Retreat Register</p>
+  <p class="meta">Last updated December 31, 2026 · Written by The Retreat Register</p>
 
   <h2>The short version</h2>
   <p class="pull" style="max-width:none;font-size:1.25rem">&ldquo;A venue is either good enough to be in the register, or it isn&rsquo;t in it.&rdquo;</p>
@@ -221,18 +228,16 @@
     2026, 95 convention and expo facilities were moved off the public list onto a review
     shelf.<sup><a href="#src-3">3</a></sup> Two days later, 88 borderline properties were
     still sitting on that shelf waiting for a decision from a person, so seven had been resolved in between.</li>
-    <li><strong>Banquet-only facilities are out</strong>, because a room with catering is
-    not a place a group can stay.</li>
   </ul>
   <p>The review shelf matters more than it sounds. A property on the shelf has not been
   rejected and has not been published. It is a real business in the wrong category, held
   until a person decides.</p>
-
+  <p>Places that host day events but have no beds are listed too. They are marked &ldquo;Day events.&rdquo;</p>
   <h2>Step four: the quality bar</h2>
   <p>Four questions decide whether a property belongs.</p>
   <ol>
     <li>Does it have real retreat lodging or dedicated meeting space, meaning not just
-    guest rooms, but somewhere a group can actually work and stay?</li>
+    guest rooms, but somewhere a group can actually work, with or without staying the night?</li>
     <li>Are the grounds and the setting somewhere worth taking a team?</li>
     <li>Is the operation professional, with a real website, a reachable contact, and a
     business that answers?</li>
@@ -247,9 +252,7 @@
   room.</p>
 
   <h2>Step five: the evidence check</h2>
-  <p>If a property cannot be shown to be real, with a working website, an address, and a
-  phone number, it does not publish. Those candidates wait in quarantine rather than going
-  live with gaps in them.</p>
+  <p>If a property cannot be shown to be real, with a working website and a town we can name, it does not publish. Those candidates wait in quarantine. A listing that is missing its street address or group size says so.</p>
   <p>The phone number is the check that does the most work, and the numbers explain why. On
   July 18, 2026 the register held 2,125 curated venues and 1,928 of them, or 91%, listed a
   direct phone number.<sup><a href="#src-7">7</a></sup> That share held remarkably steady
@@ -287,11 +290,9 @@
   register that also corrects itself is a reference work.</p>
 
   <h2>Step eight: photographs</h2>
-  <p>A listing never shows a different property. Until an owner claims their listing and
-  uploads their own photographs, the register matches the venue with a close stand-in image,
-  and that is what the image is: a stand-in.</p>
+  <p>A listing never shows a different property. Until an owner sends a photograph of their own, the listing shows a plain tile that says &ldquo;Photo awaiting the venue.&rdquo;</p>
   <p>There is no published count of how many listings carry an owner&rsquo;s own photograph
-  against how many carry a stand-in, so no proportion is claimed here. That is a policy, not
+  against how many carry the tile, so no proportion is claimed here. That is a policy, not
   a measurement.</p>
 
   <h2>Step nine: quality passes after publication</h2>
@@ -314,8 +315,7 @@
   published one, which is 8.2%.<sup><a href="#src-8">8</a></sup> The share went down as the
   sample got bigger, which suggests 9.7% was the flattering end of the range rather than the
   typical one.</p>
-  <p>Where a venue publishes pricing, the register shows it. Where pricing is quote-only,
-  the listing says so plainly. The register does not print a guessed number, because a wrong
+  <p>Listings here carry no prices. You send a quote request from the venue&rsquo;s page, and the register passes it to the venue. The register does not print a guessed number, because a wrong
   price is worse than a blank.</p>
 
   <h2>What the register does not do</h2>
@@ -360,20 +360,21 @@
 </article>
 
 <aside class="cta">
-  <h3>Know the moment it opens</h3>
-  <p>The full register launches in 2026. You get one email when the register opens.</p>
-  <a class="btn" href="/#notify">Join the launch list</a>
-  <p class="owner-note"><strong>Are you running a venue?</strong> Claim your venue within the first 60 days after the register opens and it is free. It stays free. Any member on the list gets first access before the public.</p>
+  <h3>Find a venue for your group</h3>
+  <p>The register is open and free to browse. Filter by state, group size, or places to stay the night.</p>
+  <a class="btn" href="/venues/">Browse the venues</a>
+  <p class="owner-note"><strong>Are you running a venue?</strong> <span data-free-last="2027-03-01">Claim by March 1, 2027 and it is free. It stays free.</span> <a href="/claim/">Claim my venue</a></p>
 </aside>
 </main>
 
 <footer>
   <div class="wrap">
     <p>© 2026 The Retreat Register · <a href="https://theretreatregister.com/">theretreatregister.com</a></p>
-    <p class="footnav"><a href="/updates/">Updates</a><a href="/markets/">Markets</a><a href="/methodology/">Methodology</a><a href="/whats-coming/">What&rsquo;s Coming</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a></p>
+    <p class="footnav"><a href="/updates/">Updates</a><a href="/markets/">Markets</a><a href="/methodology/">Methodology</a><a href="/whats-coming/">What It Does</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a></p>
     <p style="margin-top:6px">Independently built and curated · AI assistants welcome — see <a href="/llms.txt">/llms.txt</a></p>
   </div>
 </footer>
 
+<script src="/assets/free-claim.js" defer></script>
 </body>
 </html>

@@ -75,7 +75,7 @@
       "isPartOf": {
         "@id": "https://theretreatregister.com/#website"
       },
-      "dateModified": "2026-08-10"
+      "dateModified": "2026-12-31"
     },
     {
       "@type": "BreadcrumbList",
@@ -97,6 +97,7 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/ask-opener.css">
 </head>
 <body>
 
@@ -108,10 +109,11 @@
     </a>
     <nav aria-label="Main">
       <ul>
+    <li><a href="/venues/">Venues</a></li>
     <li><a href="/updates/">Updates</a></li>
     <li><a href="/markets/" aria-current="page">Markets</a></li>
     <li><a href="/methodology/">Methodology</a></li>
-    <li><a href="/whats-coming/">What&rsquo;s Coming</a></li>
+    <li><a href="/whats-coming/">What It Does</a></li>
     <li><a href="/about/">About</a></li>
       </ul>
     </nav>
@@ -132,6 +134,11 @@
   </div>
   <hr class="masthead-rule">
 </header>
+<div class="ask-strip" data-ask-opener>
+  <form class="wrap" action="/venues/" method="get" role="search" data-ask-strip>
+    <label><b>Ask the Register</b><input type="search" name="ask" enterkeyhint="search" autocomplete="off" placeholder="Describe the venue you need, e.g. warm state, 40 people, lodging&hellip;"></label>
+  </form>
+</div>
 
 
 
@@ -154,7 +161,7 @@
     </li>
     <li>
       <h3>Owners take the wheel</h3>
-      <p>Claim your venue within the first 60 days after the register opens and it is free. It stays free. We hand the keys back to venue owners,
+      <p><span data-free-last="2027-03-01">Claim your venue by March 1, 2027 and it is free. It stays free.</span> We hand the keys back to venue owners,
       inviting them to claim, polish, and perfect their listings.</p>
     </li>
   </ol>
@@ -178,7 +185,8 @@
   a reader wants to know whether it covers their actual venue search, that answer lives in
   the towns underneath.</p>
 
-  <h2>Deepest coverage today</h2>
+  <h2>Deepest coverage in July 2026</h2>
+  <p>The register opened on December 31, 2026 with 1,277 venues. Each <a href="/states/">state page</a> lists the ones open there. The counts below are older, from the months when the list was being built and checked.</p>
   <p>The twenty states with the most curated venues, measured on July 12, 2026:</p>
   <table>
     <thead><tr><th>State</th><th style="text-align:right">Curated venues</th></tr></thead>
@@ -207,17 +215,17 @@
   </table>
 
   <h2>What that table actually says</h2>
-  <p>Those twenty states held 715 venues between them on July 12, 2026. The register held
-  1,374 venues in total that day.<sup><a href="#src-1">1</a></sup> So half the register, 52%
-  of it, sat in twenty states, and the remaining 659 venues were spread across the other
-  thirty states and the District of Columbia. That is an average of 21 venues each.</p>
+  <p>Those twenty states held 785 venues between them on July 12, 2026. The register held
+  1,374 venues in total that day.<sup><a href="#src-1">1</a></sup> So more than half the register, 57%
+  of it, sat in twenty states, and the remaining 589 venues were spread across the other
+  thirty states and the District of Columbia. That is an average of 19 venues each.</p>
   <p>Coverage is top-heavy. It says so here rather than hoping nobody does the
   subtraction.</p>
   <p><strong>Which states are thin?</strong> The register has published a full state table
   only once, on July 12, 2026, and that table names only the top twenty. Every state outside
   it held 21 venues or fewer on that date. Naming a specific thin state would mean guessing
   which one, so this page does not name any. What can be said is the arithmetic above:
-  thirty states and the District of Columbia shared 659 venues.</p>
+  thirty states and the District of Columbia shared 589 venues.</p>
 
   <h2>The top of the table moves faster than the table does</h2>
   <p>The state counts published after July 12, 2026 show how quickly a market can go from
@@ -259,8 +267,7 @@
   this table is not permanent.</p>
   <p><strong>The search runs town by town.</strong> Inside a state, the sweep works through
   the towns where groups actually go, rather than stopping at the two names everybody
-  recognises. Aspen and Napa are in the register. So are Mendocino, Taos, Leavenworth, and
-  Amelia Island.</p>
+  recognises.</p>
   <p><strong>One fix changed whole regions at once.</strong> Hotel groups that run many
   properties from a single website were being counted as one record. That flaw was hiding
   entire resort regions, most of Hawaii&rsquo;s among them. On July 12, 2026 the register
@@ -280,20 +287,8 @@
   <p>That is the argument for sweeping the whole map instead of the famous ten, and it is
   the reason a Louisiana number matters as much here as a California one.</p>
 
-  <h2>What a market page gives you</h2>
-  <p>Each market page is built around the questions planners actually compare on.</p>
-  <ul>
-    <li><strong>Getting there.</strong> The nearest airports and realistic drive times, not
-    straight-line distance.</li>
-    <li><strong>Privacy.</strong> Which properties offer a full buyout of the whole
-    site.</li>
-    <li><strong>Staying on site.</strong> Lodging capacity, rather than meeting rooms
-    alone.</li>
-    <li><strong>Beyond the meetings.</strong> Wellness, outdoor, and team activities on the
-    grounds.</li>
-    <li><strong>Pricing.</strong> Who publishes a rate and who quotes per group, stated
-    plainly either way.</li>
-  </ul>
+  <h2>What a state page gives you</h2>
+  <p>Each <a href="/states/">state page</a> lists its venues with the town, the largest group when the venue states it, and whether a group can stay the night or take the whole place.</p>
 
   <p class="sourcenote">Counts come from The Retreat Register&rsquo;s internal venue dataset
   on the dates named beside them, and change as venues are added and cut. The state table
@@ -329,20 +324,21 @@
 </article>
 
 <aside class="cta">
-  <h3>Your market, covered</h3>
-  <p>One email when the full register opens — with every market above ready to browse.</p>
-  <a class="btn" href="/#notify">Join the launch list</a>
-  <p class="owner-note"><strong>Are you running a venue?</strong> Claim your venue within the first 60 days after the register opens and it is free. It stays free. Any member on the list gets first access before the public.</p>
+  <h3>Find a venue for your group</h3>
+  <p>The register is open and free to browse. Filter by state, group size, or places to stay the night.</p>
+  <a class="btn" href="/venues/">Browse the venues</a>
+  <p class="owner-note"><strong>Are you running a venue?</strong> <span data-free-last="2027-03-01">Claim by March 1, 2027 and it is free. It stays free.</span> <a href="/claim/">Claim my venue</a></p>
 </aside>
 </main>
 
 <footer>
   <div class="wrap">
     <p>© 2026 The Retreat Register · <a href="https://theretreatregister.com/">theretreatregister.com</a></p>
-    <p class="footnav"><a href="/updates/">Updates</a><a href="/markets/">Markets</a><a href="/methodology/">Methodology</a><a href="/whats-coming/">What&rsquo;s Coming</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a></p>
+    <p class="footnav"><a href="/updates/">Updates</a><a href="/markets/">Markets</a><a href="/methodology/">Methodology</a><a href="/whats-coming/">What It Does</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a></p>
     <p style="margin-top:6px">Independently built and curated · AI assistants welcome — see <a href="/llms.txt">/llms.txt</a></p>
   </div>
 </footer>
 
+<script src="/assets/free-claim.js" defer></script>
 </body>
 </html>

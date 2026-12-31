@@ -75,7 +75,7 @@
       "isPartOf": {
         "@id": "https://theretreatregister.com/#website"
       },
-      "dateModified": "2026-08-10"
+      "dateModified": "2026-12-31"
     },
     {
       "@type": "BreadcrumbList",
@@ -97,6 +97,7 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/ask-opener.css">
 </head>
 <body>
 
@@ -108,10 +109,11 @@
     </a>
     <nav aria-label="Main">
       <ul>
+    <li><a href="/venues/">Venues</a></li>
     <li><a href="/updates/">Updates</a></li>
     <li><a href="/markets/">Markets</a></li>
     <li><a href="/methodology/">Methodology</a></li>
-    <li><a href="/whats-coming/">What&rsquo;s Coming</a></li>
+    <li><a href="/whats-coming/">What It Does</a></li>
     <li><a href="/about/">About</a></li>
       </ul>
     </nav>
@@ -131,6 +133,11 @@
   </div>
   <hr class="masthead-rule">
 </header>
+<div class="ask-strip" data-ask-opener>
+  <form class="wrap" action="/venues/" method="get" role="search" data-ask-strip>
+    <label><b>Ask the Register</b><input type="search" name="ask" enterkeyhint="search" autocomplete="off" placeholder="Describe the venue you need, e.g. warm state, 40 people, lodging&hellip;"></label>
+  </form>
+</div>
 
 
 
@@ -188,18 +195,14 @@
   reporting.</p>
 
   <h2>Venue owners</h2>
-  <p><strong>If your property is in the register.</strong> Claim your venue within the first 60 days after the register opens and it is free. It stays free. Claiming lets you add details, replace a stand-in image with
-  your own photographs, and put current contact information in front of planners. If you
-  want first access when claiming opens, <a href="/#notify">join the launch list</a> and
-  say hello at the address above.</p>
+  <p><strong>If your property is in the register.</strong> <span data-free-last="2027-03-01">Claim by March 1, 2027 and it is free. It stays free.</span> Claiming lets you add details, add a photograph of your own, and keep the listing correct. Start on the <a href="/claim/">claim page</a>.</p>
   <p>That is why the register looks for the basics first, like a direct phone line and
-  physical event space. Claiming your venue profile ensures corporate planners connect
-  straight to your team without any missing details.</p>
+  physical event space.</p>
   <p><strong>If your property is not in the register.</strong> Write in with the name and
   the website. Every property is judged against the same four questions:</p>
   <ol>
     <li>Is there real retreat lodging or dedicated meeting space, meaning somewhere a group
-    can work and stay rather than just guest rooms?</li>
+    can work, with or without staying the night, rather than just guest rooms?</li>
     <li>Are the grounds and the setting somewhere worth taking a team?</li>
     <li>Is the operation professional, with a real website, a reachable contact, and a
     business that answers?</li>
@@ -209,7 +212,7 @@
   <p>A property that fails on one of those is not being judged on how nice it is. It is
   being judged on whether a planner searching this register would be well served by finding
   it. Some categories are kept out by policy regardless of quality: budget and economy
-  hotel chains, municipal convention centers, expo halls, and banquet-only facilities.</p>
+  hotel chains, municipal convention centers, and expo halls.</p>
   <p><strong>If a listing has the wrong owner details.</strong> Send the correction to the
   same address. There is no fee for a correction, whether or not the listing has been
   claimed.</p>
@@ -249,10 +252,11 @@
 <footer>
   <div class="wrap">
     <p>© 2026 The Retreat Register · <a href="https://theretreatregister.com/">theretreatregister.com</a></p>
-    <p class="footnav"><a href="/updates/">Updates</a><a href="/markets/">Markets</a><a href="/methodology/">Methodology</a><a href="/whats-coming/">What&rsquo;s Coming</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a></p>
+    <p class="footnav"><a href="/updates/">Updates</a><a href="/markets/">Markets</a><a href="/methodology/">Methodology</a><a href="/whats-coming/">What It Does</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a></p>
     <p style="margin-top:6px">Independently built and curated · AI assistants welcome — see <a href="/llms.txt">/llms.txt</a></p>
   </div>
 </footer>
 
+<script src="/assets/free-claim.js" defer></script>
 </body>
 </html>
