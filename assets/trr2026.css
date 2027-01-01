@@ -565,3 +565,26 @@ main blockquote p:last-child{margin-bottom:0}
    they are marked rather than left to blend into the sentence. */
 article blockquote strong,
 main blockquote strong{color:var(--pine)}
+
+/* phone menu */
+/* Logo row on top, then one row of links that swipes sideways. The logo row scrolls
+   away (phones upright or on their side) and only the links stay on screen. launch.mjs adds this file to the live
+   pages' trr2026.css, so both kinds of page match. */
+@media (max-width:640px),(max-height:500px){
+  .masthead-shell{top:-50px}
+  .masthead-bar{padding-block:12px 0;gap:0}
+  .masthead-bar .brand{height:38px}
+  .masthead-bar nav{flex:0 0 calc(100% + 2*var(--gutter));min-width:0;margin-inline:calc(-1*var(--gutter))}
+  .masthead-bar nav ul{
+    flex-wrap:nowrap;gap:22px;padding-inline:var(--gutter);letter-spacing:.08em;
+    overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);
+    mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);
+  }
+  .masthead-bar nav ul::-webkit-scrollbar{display:none}
+  .masthead-bar nav li{flex:none}
+  .masthead-bar nav li:last-child{padding-right:24px}
+  .masthead-bar nav a{display:block;line-height:44px;white-space:nowrap}
+  .masthead-bar nav a:focus-visible{outline-offset:-3px}
+}
+/* phone menu end */

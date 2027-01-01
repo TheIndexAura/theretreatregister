@@ -7,8 +7,7 @@ for (const el of document.querySelectorAll("[data-free-last]")) {
   const left = (Date.parse(el.dataset.freeLast) - Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / 86_400_000;
 
   if (left < 0) {
-    if (el.dataset.freeAfter) el.textContent = el.dataset.freeAfter;
-    else el.hidden = true;
+    el.hidden = true;
   } else if (el.dataset.freeCount !== undefined) {
     el.textContent = left === 0 ? "Last day to claim it free" : `${left} ${left === 1 ? "day" : "days"} left to claim it free`;
   }

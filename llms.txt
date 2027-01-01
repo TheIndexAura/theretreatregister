@@ -16,6 +16,7 @@ from public sources and checked by software before they are published.
   overnight stay
 - [Browse by state](https://theretreatregister.com/states/)
 - [Claim a venue](https://theretreatregister.com/claim/): for venue owners
+- [Add a venue](https://theretreatregister.com/add-venue/): for owners whose venue is not on the register yet
 - [Updates](https://theretreatregister.com/updates/): progress published
   with real numbers — coverage snapshots, data findings, and what gets cut and why
 - [Build log](https://theretreatregister.com/updates/build-log/): one dated entry per
@@ -28,6 +29,7 @@ from public sources and checked by software before they are published.
 - [About](https://theretreatregister.com/about/): what the register is and the rules
   it runs on
 - [Contact](https://theretreatregister.com/contact/): corrections and inquiries
+- [Venue list as data](https://theretreatregister.com/data/venues.min.json): name, town, size and link of every venue
 - [RSS feed](https://theretreatregister.com/rss.xml)
 
 ## Status on 2026-07-12, before the register opened

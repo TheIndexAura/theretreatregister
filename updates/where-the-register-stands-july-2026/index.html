@@ -132,6 +132,7 @@
     </nav>
   </div>
 </div>
+<script data-menu-start>{const a=document.querySelector(".masthead-bar [aria-current]");if(a)a.closest("ul").scrollLeft=a.offsetLeft-60}</script>
 <header class="masthead">
   <div class="wrap masthead-body">
     <div>
@@ -168,7 +169,7 @@
     <li>Also on July 10, faith-based retreat centres were reviewed one by one against the
     same quality bar as everyone else: 7 promoted, 2
     declined.<sup><a href="#src-4">4</a></sup></li>
-    <li>On July 11, one person read every row and cut those 274 entries. Budget hotel chains dressed up as
+    <li>On July 11, one person read every row and cut 274 entries. Budget hotel chains dressed up as
     retreat centres, and dozens of template-name fakes pointing at unrelated
     websites.<sup><a href="#src-2">2</a></sup></li>
     <li>Separately, and on its own running tally, the classification judge had rejected 369
@@ -182,7 +183,7 @@
 
   <h2>Where coverage runs deepest</h2>
   <p>The twenty deepest states by curated venues on July 12, 2026:<sup><a href="#src-7">7</a></sup></p>
-  <table>
+  <div style="overflow-x:auto"><table>
     <thead><tr><th>State</th><th style="text-align:right">Curated venues</th><th>State</th><th style="text-align:right">Curated venues</th></tr></thead>
     <tbody>
       <tr><td>California</td><td class="n">106</td><td>South Carolina</td><td class="n">31</td></tr>
@@ -196,7 +197,7 @@
       <tr><td>Michigan</td><td class="n">35</td><td>Georgia</td><td class="n">23</td></tr>
       <tr><td>Ohio</td><td class="n">33</td><td>Utah</td><td class="n">21</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p>Those twenty states hold 785 venues between them. Against a register of 1,374, that is
   57.1% of everything, which leaves 589 venues spread across the other thirty states and the
   District of Columbia. An average of nineteen each.</p>
@@ -244,7 +245,7 @@
   <h2>Where these numbers went next</h2>
   <p>This page is a photograph of July 12, 2026. The register kept publishing its own count
   for another nine days, so here is where the line went, with every reading dated.</p>
-  <table>
+  <div style="overflow-x:auto"><table>
     <thead><tr><th>Date</th><th style="text-align:right">Curated venues</th></tr></thead>
     <tbody>
       <tr><td>July 12, 2026<sup><a href="#src-1">1</a></sup></td><td class="n">1,374</td></tr>
@@ -253,7 +254,7 @@
       <tr><td>July 18, 2026<sup><a href="#src-13">13</a></sup></td><td class="n">2,125</td></tr>
       <tr><td>July 19, 2026<sup><a href="#src-14">14</a></sup></td><td class="n">2,152</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p>The register’s count rose sharply over five days, then fell in a single day. The brand-family fix likely added venues, and some restored rejections rejoined the pipeline, but how much each one added to the published list is not known. The build log entry for July 18, 2026 says the fall came from quality passes that removed venues.</p>
   <p>Two independent pages agree the register got smaller that day. It is the only day in the
   published series where that happened, and it is on this site rather than buried, which is
@@ -323,14 +324,14 @@
   <h3>Find a venue for your group</h3>
   <p>The register is open and free to browse. Filter by state, group size, or places to stay the night.</p>
   <a class="btn" href="/venues/">Browse the venues</a>
-  <p class="owner-note"><strong>Are you running a venue?</strong> <span data-free-last="2027-03-01">Claim by March 1, 2027 and it is free. It stays free.</span> <a href="/claim/">Claim my venue</a></p>
+  <p class="owner-note"><strong>Are you running a venue?</strong> <span data-free-last="2027-03-01">Claim by March 1, 2027 and it is free. It stays free.</span> <a href="/claim/">Claim my venue</a>. Not on the register yet? <a href="/add-venue/">Add your venue</a></p>
 </aside>
 </main>
 
 <footer>
   <div class="wrap">
     <p>© 2026 The Retreat Register · <a href="https://theretreatregister.com/">theretreatregister.com</a></p>
-    <p class="footnav"><a href="/updates/">Updates</a><a href="/markets/">Markets</a><a href="/methodology/">Methodology</a><a href="/whats-coming/">What It Does</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/rss.xml">RSS</a></p>
+    <p class="footnav"><a href="/updates/">Updates</a><a href="/markets/">Markets</a><a href="/methodology/">Methodology</a><a href="/whats-coming/">What It Does</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/add-venue/">Add your venue</a><a href="/rss.xml">RSS</a></p>
     <p style="margin-top:6px">Independently built and curated · AI assistants welcome — see <a href="/llms.txt">/llms.txt</a></p>
   </div>
 </footer>
