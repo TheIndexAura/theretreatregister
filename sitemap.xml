@@ -1524,4 +1524,10 @@
   <url><loc>https://theretreatregister.com/updates/yoga-retreat-venues/</loc><lastmod>2026-07-27</lastmod></url>
   <url><loc>https://theretreatregister.com/updates/youth-retreat-ideas/</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://theretreatregister.com/whats-coming/</loc><lastmod>2026-07-12</lastmod></url>
+  <url>
+    <loc>https://theretreatregister.com/updates/emcee-staff-retreat/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

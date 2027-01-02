@@ -6,7 +6,15 @@
   <atom:link href="https://theretreatregister.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Progress from The Retreat Register, published with real numbers: coverage snapshots, data findings, and what gets cut from the register and why.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 20:11:35 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 00:35:59 +0000</lastBuildDate>
+
+  <item>
+    <title>How to Emcee a Staff Retreat: A One-Page Run Sheet</title>
+    <link>https://theretreatregister.com/updates/emcee-staff-retreat/</link>
+    <guid isPermaLink="true">https://theretreatregister.com/updates/emcee-staff-retreat/</guid>
+    <pubDate>Sat, 02 Jan 2027 00:35:59 +0000</pubDate>
+    <description>A run sheet for the staff member asked to emcee a retreat: the opening, the hand-offs, the timekeeping and energy dips.</description>
+  </item>
 
   <item>
     <title>Friends Dropped Out of the Group Trip? Agree the Bill Rule First</title>
