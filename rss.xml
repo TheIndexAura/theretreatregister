@@ -6,7 +6,15 @@
   <atom:link href="https://theretreatregister.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>Progress from The Retreat Register, published with real numbers: coverage snapshots, data findings, and what gets cut from the register and why.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 00:35:59 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 12:35:31 +0000</lastBuildDate>
+
+  <item>
+    <title>After the Planning Retreat: Give Each Goal an Owner and a Date</title>
+    <link>https://theretreatregister.com/updates/after-the-planning-retreat/</link>
+    <guid isPermaLink="true">https://theretreatregister.com/updates/after-the-planning-retreat/</guid>
+    <pubDate>Sat, 02 Jan 2027 12:35:31 +0000</pubDate>
+    <description>Keep a strategic plan moving after the retreat: one owner and one next step per goal, and a date for the first check-in.</description>
+  </item>
 
   <item>
     <title>How to Emcee a Staff Retreat: A One-Page Run Sheet</title>
